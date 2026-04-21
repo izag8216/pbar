@@ -1,0 +1,6 @@
+"""python -m pbar  entry point."""
+
+from .demo import main
+
+if __name__ == "__main__":
+    main()

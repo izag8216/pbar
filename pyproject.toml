@@ -1,0 +1,56 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pbar-cli"
+version = "1.0.0"
+description = "Lightweight, zero-dependency CLI progress bar library with multiple styles"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [
+    {name = "izag8216", email = "izag8216@example.com"}
+]
+keywords = ["progress", "bar", "cli", "terminal", "progressbar", "tty"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Topic :: System :: Shells",
+    "Topic :: Terminals",
+    "Typing :: Typed",
+]
+requires-python = ">=3.9"
+
+[project.urls]
+Homepage = "https://github.com/izag8216/pbar"
+Repository = "https://github.com/izag8216/pbar"
+Issues = "https://github.com/izag8216/pbar/issues"
+
+[project.scripts]
+pbar = "pbar.demo:main"
+
+[tool.setuptools.packages.find]
+include = ["pbar*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+addopts = "--cov=pbar --cov-report=term-missing --cov-fail-under=80"
+
+[tool.mypy]
+python_version = "3.9"
+strict = true
+warn_return_any = true
+warn_unused_configs = true
+warn_redundant_casts = true
+warn_unused_ignores = true
